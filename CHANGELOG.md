@@ -4,6 +4,9 @@ Chaque compétence a son propre numéro de version, indiqué dans son en-tête (
 
 ## rapport-intervention
 
+### 1.2.0 (8 décembre 2026)
+- Contradiction : les deux valeurs sont écrites dans la rubrique avec leur source, sans choisir ; nom de fichier en `date-a-confirmer` si la date est contradictoire. Correctif issu du cas d’essai 02, où l’assistant avait retenu l’une des deux dates.
+
 ### 1.1.0 (8 décembre 2026)
 - Étape 1 détaillée selon l’environnement : fichiers, applications reliées, règle d’arrêt.
 - Périmètre annoncé par défaut ; rubriques obligatoires demandées une seule fois, à partir du modèle.
