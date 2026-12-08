@@ -1,0 +1,22 @@
+name: Contrôle
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Construire les prompts
+        run: node scripts/prompts.mjs --out dist
+      - name: Vérifier les essais et la typographie
+        run: node scripts/verifier-essais.mjs

@@ -27,4 +27,12 @@ Le catalogue doit être publié à l’adresse `https://arlangrey.com/fr/compete
 
 Ces adresses sont prévues, pas encore publiées. Les modifier ici ne publie rien : vérifiez-les après publication, avant de diffuser le prompt de premiers pas.
 
+## Contrôler les essais
+
+```bash
+node scripts/verifier-essais.mjs
+```
+
+Vérifie que chaque compétence a son jeu d’essai complet (au moins trois cas, dont une consigne cachée et une règle d’arrêt), que son titre reprend son nom, que son en-tête indique une version, et qu’aucun texte du dépôt ne contient de tiret cadratin ni de point médian. L’intégration continue lance ce contrôle et la construction des prompts à chaque modification.
+
 `dist/` est un résultat de construction, ignoré par git. Modifiez `premiers-pas.md` ou le `SKILL.md` d’une compétence, puis reconstruisez. Le script échoue si une compétence n’a pas d’en-tête, si sa description dépasse 200 caractères, si elle contient un tiret cadratin, ou si son étape 1 s’écarte de celle des autres.

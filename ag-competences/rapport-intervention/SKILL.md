@@ -2,6 +2,8 @@
 name: rapport-intervention
 description: "Range le compte rendu et les photos d’un technicien dans le modèle de rapport de l’entreprise et signale les écarts. À utiliser quand l’utilisateur dit « fais le rapport d’intervention »."
 license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # rapport-intervention

@@ -12,8 +12,9 @@
 
 <!-- Comment avez-vous vérifié ? Au minimum, la construction des prompts doit passer. -->
 
-- [ ] `node scripts/prompts.mjs --out dist` se termine sans erreur
-- [ ] La compétence modifiée a été exécutée dans un assistant, sur des fichiers de test
+- [ ] `node scripts/prompts.mjs --out dist` et `node scripts/verifier-essais.mjs` se terminent sans erreur
+- [ ] Tous les cas d’essai de la compétence modifiée passent dans un assistant, notés dans `essais/resultats.md`
+- [ ] La version de l’en-tête et le `CHANGELOG.md` sont à jour
 - [ ] La documentation est à jour
 
 ## Contrôles

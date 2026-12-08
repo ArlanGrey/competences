@@ -1,5 +1,7 @@
 # Compétences Arlan Grey
 
+[![Contrôle](https://github.com/ArlanGrey/competences/actions/workflows/controle.yml/badge.svg)](https://github.com/ArlanGrey/competences/actions/workflows/controle.yml)
+
 Des déroulés prêts à l’emploi qu’un assistant IA exécute avec vos fichiers et vos applications. Le premier rédige vos rapports d’intervention dans votre modèle ; les suivants arrivent au fil des fiches publiées sur [arlangrey.com](https://arlangrey.com/fr/). Chaque compétence s’exécute dans votre assistant, ne transmet rien à Arlan Grey et demande votre accord avant d’envoyer quoi que ce soit.
 
 ## Pour commencer
@@ -35,6 +37,10 @@ Chaque compétence vérifie ses accès à l’étape 1 et vous dit quoi relier s
 | [Rapport d’intervention](ag-competences/rapport-intervention/SKILL.md) | Le compte rendu et les photos d’un technicien rangés dans votre modèle, avec ce qui manque | Votre modèle de rapport, le compte rendu |
 
 La construction des prompts pour le site est décrite dans [`scripts/README.md`](scripts/README.md).
+
+## Qualité
+
+Chaque compétence a un jeu d’essai dans [`essais/`](essais/README.md) : des fichiers fictifs, des critères à cocher et un registre des essais réalisés. Une nouvelle version n’est publiée que si tous ses cas passent. L’intégration continue vérifie à chaque modification que les prompts se construisent, que les essais sont complets et que la typographie est respectée. Les évolutions sont notées dans le [journal des modifications](CHANGELOG.md).
 
 ## Aller plus loin
 
