@@ -1,31 +1,45 @@
 # Compétences Arlan Grey
 
-Compétences pour assistant IA proposées par Arlan Grey, cabinet de conseil en stratégie, IA et transformation. Chaque compétence est un fichier `SKILL.md` que votre assistant lit et exécute, avec vos fichiers : rien n’est transmis à Arlan Grey.
+Des déroulés prêts à l’emploi qu’un assistant IA exécute avec vos fichiers et vos applications. Le premier rédige vos rapports d’intervention dans votre modèle ; les suivants arrivent au fil des fiches publiées sur [arlangrey.com](https://arlangrey.com/fr/). Chaque compétence s’exécute dans votre assistant, ne transmet rien à Arlan Grey et demande votre accord avant d’envoyer quoi que ce soit.
 
-## Compétences disponibles
+## Pour commencer
 
-| Compétence | Ce qu’elle fait |
-| --- | --- |
-| [rapport-intervention](rapport-intervention/SKILL.md) | Rédige le rapport d’intervention d’un technicien dans le modèle de l’entreprise, à partir de son compte rendu et de ses photos, et signale ce qui manque. |
+Collez [`premiers-pas.md`](premiers-pas.md) dans votre assistant IA. Il vous demande votre métier, vérifie ce que votre assistant sait faire, vous propose les compétences adaptées et lance la première avec vous.
 
-## Installer une compétence
+Si vous savez déjà quelle compétence vous voulez, copiez son prompt et collez-le dans n’importe quel assistant :
 
-**Dans Claude (web ou application)**
-1. Téléchargez l’archive `.zip` de la compétence depuis sa fiche sur arlangrey.com.
-2. Ouvrez Personnaliser, puis Compétences, et importez l’archive.
-3. Activez la compétence, ainsi que la création de fichiers dans les paramètres.
+```bash
+node scripts/prompts.mjs rapport-intervention | pbcopy
+```
 
-**Dans Claude Code**
-Copiez le dossier de la compétence dans `~/.claude/skills/` (pour vous) ou dans `.claude/skills/` à la racine d’un projet.
+Ou installez-la comme compétence, pour la retrouver la prochaine fois :
 
-## Avant de l’utiliser
+```bash
+npx skills add Arlan-Grey/competences --skill rapport-intervention
+```
 
-Utilisez ces compétences dans un assistant que votre entreprise autorise pour ses données clients. Relisez toujours le résultat : les compétences préparent des brouillons, elles n’envoient rien sans votre accord.
+Vous pouvez aussi copier un dossier de `ag-competences/` dans `~/.claude/skills/`, ou le compresser en .zip et l’importer dans les applications Claude, sous Personnaliser → Compétences. Activez aussi la création de fichiers dans les paramètres.
+
+## Relier vos applications
+
+Chaque compétence vérifie ses accès à l’étape 1 et vous dit quoi relier s’il manque quelque chose.
+
+- **Fichiers :** l’assistant doit pouvoir lire vos documents et vos images, et créer des fichiers Word ou PDF. Dans Claude, activez la création de fichiers dans les paramètres.
+- **Messagerie et autres applications :** reliez-les par les connecteurs de votre assistant (Gmail, Outlook ou autre). Une compétence n’en a besoin que si sa ligne « Requis » les cite.
+- **Vos données :** utilisez un assistant que votre entreprise autorise pour ses données clients.
+
+## Les compétences
+
+| Compétence | Ce qu’elle fait | Requiert |
+|---|---|---|
+| [Rapport d’intervention](ag-competences/rapport-intervention/SKILL.md) | Le compte rendu et les photos d’un technicien rangés dans votre modèle, avec ce qui manque | Votre modèle de rapport, le compte rendu |
+
+La construction des prompts pour le site est décrite dans [`scripts/README.md`](scripts/README.md).
 
 ## Aller plus loin
 
-Arlan Grey met en service des versions reliées à vos outils et accompagne vos équipes. Premier échange de 30 minutes, sans frais, sur arlangrey.com.
+Arlan Grey met en service des versions reliées à vos outils et forme vos équipes à s’en servir. [Premier échange de 30 minutes, sans frais](https://arlangrey.com/fr/#contact).
 
 ## Licence
 
-MIT, voir [LICENSE](LICENSE). Vous pouvez réutiliser et adapter ces compétences, en conservant la mention d’Arlan Grey.
+[MIT](LICENSE).

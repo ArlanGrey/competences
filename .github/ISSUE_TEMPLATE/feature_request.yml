@@ -1,0 +1,32 @@
+name: Proposer une compétence ou une évolution
+description: Suggérer une nouvelle compétence ou une amélioration d’une compétence existante
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Quel problème cherchez-vous à résoudre ?
+      description: Le besoin ou le cas d’usage. Des exemples concrets aident.
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ce que vous proposez
+      description: Que ferait la compétence ? Que dirait-on à son assistant pour la lancer ?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Autres pistes envisagées
+      description: Les autres approches et pourquoi celle-ci vous paraît meilleure.
+    validations:
+      required: false
+  - type: input
+    id: applications
+    attributes:
+      label: Applications concernées (le cas échéant)
+      description: Dans quelles applications la compétence lirait-elle ou écrirait-elle ? (par exemple Gmail, Outlook, votre logiciel métier)
+    validations:
+      required: false
