@@ -11,7 +11,7 @@ const DOSSIER = join(RACINE, "ag-competences");
 const PREMIERS_PAS = join(RACINE, "premiers-pas.md");
 // Adresses prévues des fiches sur le site ; le Markdown produit en fournit le contenu.
 const FICHES_URL = "https://arlangrey.com/fr/competences";
-const ETAPE_1 = "1. Vérifier d’abord ce dont la compétence a besoin.";
+const ETAPE_1 = "1. Vérifier d’abord les accès.";
 
 // Un prompt collé arrive sans déclencheur « À utiliser quand » : il demande d’emblée d’appliquer le déroulé.
 const INTRO =
