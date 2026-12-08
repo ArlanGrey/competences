@@ -4,5 +4,5 @@ contact_links:
     url: https://arlangrey.com/fr/#contact
     about: Une question sur une mise en service ou un accompagnement (hors de ce dépôt).
   - name: Failles de sécurité
-    url: https://github.com/Arlan-Grey/competences/blob/main/SECURITY.md
+    url: https://github.com/ArlanGrey/competences/blob/main/SECURITY.md
     about: Signalez les problèmes de sécurité en privé, pas dans un ticket public.

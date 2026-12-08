@@ -15,7 +15,7 @@ node scripts/prompts.mjs rapport-intervention | pbcopy
 Ou installez-la comme compétence, pour la retrouver la prochaine fois :
 
 ```bash
-npx skills add Arlan-Grey/competences --skill rapport-intervention
+npx skills add ArlanGrey/competences --skill rapport-intervention
 ```
 
 Vous pouvez aussi copier un dossier de `ag-competences/` dans `~/.claude/skills/`, ou le compresser en .zip et l’importer dans les applications Claude, sous Personnaliser → Compétences. Activez aussi la création de fichiers dans les paramètres.
